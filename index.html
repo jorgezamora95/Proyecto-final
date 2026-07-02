@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <title>Ecommerce - Inicio</title>
+</head>
+
+<body>
+    <header id="header">
+        <h1>Tienda de <span class="text-primary">Muebles</span></h1>
+    </header>
+    <nav class="navbar navbar-expand-lg" style="background-color: #3b82f6;">
+        <div class="container-fluid px-3">
+
+            <a class="navbar-brand text-white fw-bold" href="#">
+                <span class="bg-success px-2 py-1 rounded">Logo</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Galeria</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Contacto</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <input class="form-control form-control-sm rounded-pill" type="search" placeholder="Búsqueda"
+                        style="width: 160px;">
+                    <button class="btn btn-sm btn-outline-light rounded-pill px-3">
+                        Buscar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <section class="position-relative">
+        <img src="./img/principal.jpg" alt="banner" class="hero-img w-100">
+        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+            <h2 class="fw-bold fs-1">Tienda en línea con Bootstrap</h2>
+        </div>
+    </section>
+    <main>
+        <h2 class="main-header">Nuestros Productos</h2>
+        <!-- Primera sección del proyecto, con dos clumnas lg-6 crea dos columnas  -->
+        <section class="px-3 px-lg-5 row gx-4 mt-4">
+            <article class="row gx-0">
+                <div class="col-lg-6 overflow-hidden img-transition">
+                    <img class="w-100" src="./img/producto1.jpg" alt="producto1">
+                </div>
+                <div
+                    class="col-lg-6 bg-primary text-light p-4 d-flex flex-column text-center justify-content-center align-items-center">
+                    <h2>Recámara Minimalista Nórdica "Scandi Comfort"</h2> <!-- le agregue datos reales para hacerlo mas realista-->
+                    <p>Recámara de diseño escandinavo que combina funcionalidad y elegancia en un espacio compacto.
+                        Incluye cama individual con cabecera tapizada, escritorio integrado para estudio o trabajo,
+                        clóset de almacenamiento superior, estanterías decorativas y espejo de cuerpo completo. Sus
+                        acabados en tonos blancos y madera natural aportan amplitud, luminosidad y un ambiente moderno,
+                        ideal para departamentos, habitaciones juveniles o espacios reducidos.</p>
+                    <span class="fs-3">$28,900 MXN</span>
+                    <button class="btn-1 mt-4">Agregar al carrito</button>
+                </div>
+            </article>
+        </section>
+        <!-- Primera sección del proyecto, con dos clumnas lg-6 crea dos columnas, lo mismo que el pasado pero aqui es la info abajo de la imagen  -->
+        <section class="px-3 px-lg-5 row gx-4 mt-4">
+            <article class="col-12 col-lg-6 d-flex flex-column mb-4">
+                <div class="overflow-hidden img-transition"> <!-- aqui duda porque no viene div, y el img-transition afecta toda la imagen, no se queda estatico como el de arriba, lo agregue para heredar del padre la propiedad -->
+                    <img class=" w-100" src="./img/producto2.jpg" alt="producto2">
+                </div>
+                <div class="bg-primary text-light p-4 d-flex flex-column flex-grow-1 text-center align-items-center">
+                    <h3>Bufetera Moderna "Nordic Elegance"</h3>
+
+                    <p>
+                        Bufetera de estilo contemporáneo con acabado en blanco mate y patas de madera
+                        maciza, diseñada para aportar elegancia y funcionalidad a cualquier sala o
+                        comedor. Cuenta con amplio espacio de almacenamiento para organizar vajillas,
+                        libros o accesorios decorativos, convirtiéndose en el complemento ideal para
+                        hogares con un estilo moderno y minimalista.
+                    </p>
+                    <span class="fs-3">$9,800 MXN</span>
+                    <button class="btn-1 mt-4">Agregar al carrito</button>
+                </div>
+            </article>
+
+            <article class="col-12 col-lg-6 d-flex flex-column mb-4"> 
+                <div class="overflow-hidden img-transition"> <!-- aqui duda porque no viene div, y el img-transition afecta toda la imagen, no se queda estatico como el de arriba, lo agregue para heredar del padre la propiedad -->
+                    <img class="img-transition1 w-100" src="./img/producto3.jpg" alt="producto3">
+                </div>
+
+                <div class="bg-primary text-light p-4 d-flex flex-column flex-grow-1 text-center align-items-center">
+                    <h3>Cama Queen "Harmony Linen"</h3>
+
+                    <p>
+                        Cama tamaño Queen con diseño minimalista y cabecera tapizada que brinda
+                        comodidad y un estilo contemporáneo. Incluye estructura resistente y una base
+                        sólida que ofrece estabilidad y durabilidad. Su combinación de tonos neutros y
+                        acabados elegantes la convierte en la opción ideal para recámaras modernas,
+                        creando un ambiente cálido, acogedor y sofisticado.
+                    </p>
+
+                    <span class="fs-3">$9,800 MXN</span>
+                    <button class="btn-1 mt-4">Agregar al carrito</button>
+                </div>
+            </article>
+
+        </section>
+
+<!-- | Clase | Desde   |
+     | ----- | ------- |
+     | sm    | 576 px  |
+     | md    | 768 px  |
+     | lg    | 992 px  |
+     | xl    | 1200 px |
+     | xxl   | 1400 px | -->
+     <!-- px-3 -> padding ejex 3rem 
+          px-lg-5 -> padding x horizontal lg cuando sea mayo la pantalla y 5 rem 
+          gx-4 -> gap x horizontal 4
+          mt-4 -> margin top 4
+          col-12 columan 12 columnas
+          col-md-5 columnas medium 6
+          col-lg coñlumna largo 4 columnas
+     -->
+
+        <!-- Sección productos (3 productos) -->
+        <section class="px-3 px-lg-5 row gx-4 mt-4">
+            <article class="col-12 col-md-6 col-lg-4 d-flex flex-column mb-4">
+                <div class="overflow-hidden img-transition"> <!-- mismo caso que los dos pasados  -->
+                    <img class="w-100" src="./img/producto4.jpg" alt="producto4">
+                </div>
+                <div class="bg-primary text-light p-4 d-flex flex-column flex-grow-1 text-center align-items-center">
+                    <h3>Sofá Modular "Urban Comfort"</h3>
+                    <p>Sofá moderno de diseño amplio y elegante, ideal para salas contemporáneas. Sus cojines suaves,
+                        tonos neutros y acabados minimalistas brindan comodidad, estilo y un ambiente acogedor para el
+                        hogar.</p>
+                    <span class="fs-3">$18,900 MXN</span>
+                    <button class="btn-1 mt-4">Agregar al carrito</button>
+                </div>
+            </article>
+            <article class="col-12 col-md-6 col-lg-4 d-flex flex-column mb-4">
+                <div class="overflow-hidden img-transition">
+                    <img class="w-100" src="./img/producto5.jpg" alt="producto5">
+                </div>
+                <div class="bg-primary text-light p-4 d-flex flex-column flex-grow-1 text-center align-items-center">
+                    <h3>Sillón Lounge "Nature Gray"</h3>
+                    <p>Sillón individual con diseño moderno y estructura cómoda, perfecto para espacios de lectura o
+                        descanso. Su estilo combina madera, tapizado suave y detalles decorativos para una sala
+                        elegante.</p>
+                    <span class="fs-3">$7,500 MXN</span>
+                    <button class="btn-1 mt-4">Agregar al carrito</button>
+                </div>
+            </article>
+            <article class="col-12 col-md-6 col-lg-4 d-flex flex-column mb-4">
+                <div class="overflow-hidden img-transition">
+                    <img class="w-100" src="./img/producto6.jpg" alt="producto6">
+                </div>
+                <div class="bg-primary text-light p-4 d-flex flex-column flex-grow-1 text-center align-items-center">
+                    <h3>Sofá Minimalista "Soft Living"</h3>
+                    <p>Sofá de dos plazas con diseño limpio y elegante, ideal para salas pequeñas o departamentos
+                        modernos. Su tapizado en tono gris claro aporta frescura, comodidad y un estilo minimalista.</p>
+                    <span class="fs-3">$12,900 MXN</span>
+                    <button class="btn-1 mt-4">Agregar al carrito</button>
+                </div>
+            </article>
+        </section>
+        <!-- Encabezado h2 -->
+        <h2 class="main-header">Categorías</h2>
+        <!-- Sección categorías -->
+         <!-- aqui no se si se tiene que habilitar que al ser hover el texto se le ponga un lineado, se quedo estatico -->
+
+        <section class="px-3 px-lg-5 row gx-4 mt-4">
+            <article class="col-12 col-md-6 col-lg-4 d-flex flex-column mb-4">
+                <div class="categoria-card overflow-hidden">
+                    <img src="./img/categoria1.jpg" alt="categoria1" class="img-categoria">
+                    <h2 class="text-center py-3" style="color: #3B82F6;">Oficina</h2>
+                </div>
+            </article>
+
+            <article class="col-12 col-md-6 col-lg-4 d-flex flex-column mb-4">
+                <div class="categoria-card overflow-hidden">
+                    <img src="./img/categoria2.jpg" alt="categoria2" class="img-categoria">
+                    <h2 class="text-center py-3" style="color: #3B82F6;">Hogar</h2>
+                </div>
+            </article>
+
+            <article class="col-lg-4 d-flex flex-column">
+                <div class="categoria-card overflow-hidden">
+                    <img src="./img/categoria3.jpg" alt="categoria3" class="img-categoria">
+                    <h2 class="text-center py-3" style="color: #3B82F6;">Cocina</h2>
+                </div>
+            </article>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer class="footer px-5 mt-4">
+        <section class="container row py-5 text-center">
+            <article class="col-lg-4 mb-4">
+                <h3>Categorías</h3>
+                <nav>
+                    <ul class="list-unstyled"> <!--le quitamos los puntos que agrega a cada referencias, pero no trae un link, refresca la pagina -->
+                        <li><a href="" class="text-white text-decoration-none">Cocina</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Oficina</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Jardín</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Cochera</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Dormitorios</a></li>
+                    </ul>
+                </nav>
+            </article>
+            <article class="col-lg-4 mb-4">
+                <h3>Sobre Nosotros</h3>
+                <nav>
+                    <ul class="list-unstyled">
+                        <li><a href="" class="text-white text-decoration-none">Nuestra Historia</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Misión, Visión, Valores</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Carrera</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Politicas de Privacidad</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Términos del servicio</a></li>
+                    </ul>
+                </nav>
+            </article>
+            <article class="col-lg-4 mb-4">
+                <h3>Soporte</h3>
+                <nav>
+                    <ul class="list-unstyled">
+                        <li><a href="" class="text-white text-decoration-none">Preguntas frecuentes</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Ayuda en línea</a></li>
+                        <li><a href="" class="text-white text-decoration-none">Confianza y seguridad</a></li>
+                    </ul>
+                </nav>
+            </article>
+        </section>
+        <div class="footer-leyenda text-center py-3">
+            Todos los derechos reservados. Tienda de Muebles
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>
